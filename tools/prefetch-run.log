@@ -1,0 +1,15 @@
+== BOMs ==
+  FAIL https://repo.maven.apache.org/maven2/androidx/compose/compose-bom/2024.10.01/compose-bom-2024.10.01.pom: HTTP Error 404: Not Found
+== Seeds ==
+  FAIL https://repo.maven.apache.org/maven2/com/android/application/com.android.application.gradle.plugin/8.7.3/com.android.application.gradle.plugin-8.7.3.pom: HTTP Error 404: Not Found
+  FAIL https://repo.maven.apache.org/maven2/com/android/tools/build/gradle/8.7.3/gradle-8.7.3.pom: HTTP Error 404: Not Found
+  FAIL https://repo.maven.apache.org/maven2/com/android/tools/build/builder/8.7.3/builder-8.7.3.pom: HTTP Error 404: Not Found
+  FAIL https://repo.maven.apache.org/maven2/com/android/tools/build/manifest-merger/31.7.3/manifest-merger-31.7.3.pom: Remote end closed connection without response
+  FAIL https://repo.maven.apache.org/maven2/com/android/tools/common/31.7.3/common-31.7.3.pom: Remote end closed connection without response
+  FAIL https://repo.maven.apache.org/maven2/com/android/tools/annotations/31.7.3/annotations-31.7.3.pom: HTTP Error 404: Not Found
+  FAIL https://repo.maven.apache.org/maven2/com/android/tools/annotations/31.7.3/annotations-31.7.3.jar: HTTP Error 404: Not Found
+  FAIL https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/32.0.1-jre/guava-parent-32.0.1-jre.pom: IncompleteRead(14146 bytes read, 6646 more expected)
+  FAIL https://dl.google.com/dl/android/maven2/com/google/guava/guava-parent/32.0.1-jre/guava-parent-32.0.1-jre.pom: HTTP Error 404: Not Found
+  FAIL https://plugins.gradle.org/m2/com/google/guava/guava-parent/32.0.1-jre/guava-parent-32.0.1-jre.pom: IncompleteRead(10151 bytes read, 10641 more expected)
+  FAIL https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.pom: Remote end closed connection without response
+  FAIL https://dl.google.com/dl/android/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.pom: HTTP Error 404: Not Found

@@ -1,0 +1,69 @@
+== BOMs ==
+  FAIL https://repo.maven.apache.org/maven2/androidx/compose/compose-bom/2024.10.01/compose-bom-2024.10.01.pom: HTTP Error 404: Not Found
+== Seeds ==
+  FAIL https://repo.maven.apache.org/maven2/com/android/application/com.android.application.gradle.plugin/8.7.3/com.android.application.gradle.plugin-8.7.3.pom: HTTP Error 404: Not Found
+  FAIL https://repo.maven.apache.org/maven2/com/android/tools/build/gradle/8.7.3/gradle-8.7.3.pom: HTTP Error 404: Not Found
+  FAIL https://repo.maven.apache.org/maven2/com/android/tools/build/builder/8.7.3/builder-8.7.3.pom: HTTP Error 404: Not Found
+  FAIL https://repo.maven.apache.org/maven2/com/android/tools/build/manifest-merger/31.7.3/manifest-merger-31.7.3.pom: Remote end closed connection without response
+  FAIL https://repo.maven.apache.org/maven2/com/android/tools/common/31.7.3/common-31.7.3.pom: Remote end closed connection without response
+  FAIL https://repo.maven.apache.org/maven2/com/android/tools/annotations/31.7.3/annotations-31.7.3.pom: HTTP Error 404: Not Found
+  FAIL https://repo.maven.apache.org/maven2/com/android/tools/annotations/31.7.3/annotations-31.7.3.jar: HTTP Error 404: Not Found
+  FAIL https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/32.0.1-jre/guava-parent-32.0.1-jre.pom: IncompleteRead(14146 bytes read, 6646 more expected)
+  FAIL https://dl.google.com/dl/android/maven2/com/google/guava/guava-parent/32.0.1-jre/guava-parent-32.0.1-jre.pom: HTTP Error 404: Not Found
+  FAIL https://plugins.gradle.org/m2/com/google/guava/guava-parent/32.0.1-jre/guava-parent-32.0.1-jre.pom: IncompleteRead(10151 bytes read, 10641 more expected)
+  FAIL https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.pom: Remote end closed connection without response
+  FAIL https://dl.google.com/dl/android/maven2/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.pom: HTTP Error 404: Not Found
+== PHASE 1: walk POMs ==
+  MISSING POM ${project.groupId}:guava:31.1-android
+  MISSING POM ${project.groupId}:txw2:2.3.2
+  MISSING POM ${project.groupId}:netty-common:4.1.93.Final
+  MISSING POM ${project.groupId}:netty-buffer:4.1.93.Final
+  MISSING POM ${project.groupId}:netty-transport:4.1.93.Final
+  MISSING POM ${project.groupId}:netty-codec:4.1.93.Final
+  MISSING POM ${project.groupId}:netty-handler:4.1.93.Final
+  MISSING POM ${project.groupId}:netty-codec-http:4.1.93.Final
+  MISSING POM ${project.groupId}:netty-codec-socks:4.1.93.Final
+  MISSING POM ${project.groupId}:netty-resolver:4.1.93.Final
+  NO VERSION for dep ${project.groupId}:protobuf-java of com.google.protobuf:protobuf-java-util:3.19.2
+  RANGE UNRESOLVED androidx.arch.core:core-common [2.2.0]
+  RANGE UNRESOLVED androidx.lifecycle:lifecycle-common [2.6.2]
+  RANGE UNRESOLVED androidx.activity:activity-ktx [1.9.3]
+  RANGE UNRESOLVED androidx.compose.runtime:runtime [1.0.1]
+  RANGE UNRESOLVED androidx.compose.ui:ui-geometry [1.0.1]
+  RANGE UNRESOLVED androidx.compose.ui:ui-graphics [1.0.1]
+  RANGE UNRESOLVED androidx.compose.ui:ui-text [1.0.1]
+  RANGE UNRESOLVED androidx.compose.ui:ui-unit [1.0.1]
+  RANGE UNRESOLVED androidx.compose.ui:ui-util [1.0.1]
+  RANGE UNRESOLVED androidx.arch.core:core-common [2.1.0]
+  RANGE UNRESOLVED androidx.lifecycle:lifecycle-runtime [2.8.7]
+  RANGE UNRESOLVED androidx.lifecycle:lifecycle-runtime [2.8.7]
+  RANGE UNRESOLVED androidx.lifecycle:lifecycle-runtime-ktx [2.8.7]
+  RANGE UNRESOLVED androidx.lifecycle:lifecycle-common [2.8.7]
+  RANGE UNRESOLVED androidx.lifecycle:lifecycle-viewmodel [2.8.7]
+  RANGE UNRESOLVED androidx.activity:activity [1.7.0]
+  RANGE UNRESOLVED androidx.lifecycle:lifecycle-runtime [2.6.1]
+  RANGE UNRESOLVED androidx.lifecycle:lifecycle-viewmodel [2.6.1]
+  RANGE UNRESOLVED androidx.savedstate:savedstate [1.2.1]
+  RANGE UNRESOLVED androidx.compose.runtime:runtime [1.6.0]
+  RANGE UNRESOLVED androidx.compose.ui:ui-geometry [1.6.0]
+  RANGE UNRESOLVED androidx.compose.ui:ui-graphics [1.6.0]
+  RANGE UNRESOLVED androidx.compose.ui:ui-text [1.6.0]
+  RANGE UNRESOLVED androidx.compose.ui:ui-unit [1.6.0]
+  RANGE UNRESOLVED androidx.compose.ui:ui-util [1.6.0]
+  RANGE UNRESOLVED androidx.lifecycle:lifecycle-runtime [2.4.1]
+  RANGE UNRESOLVED androidx.lifecycle:lifecycle-common [2.6.1]
+  RANGE UNRESOLVED androidx.lifecycle:lifecycle-common [2.8.7]
+  RANGE UNRESOLVED androidx.lifecycle:lifecycle-viewmodel [2.8.7]
+  RANGE UNRESOLVED androidx.lifecycle:lifecycle-viewmodel-savedstate [2.8.7]
+  RANGE UNRESOLVED androidx.activity:activity-ktx [1.8.0]
+  RANGE UNRESOLVED androidx.compose.animation:animation-core [1.7.0]
+  RANGE UNRESOLVED androidx.compose.runtime:runtime [1.2.1]
+  RANGE UNRESOLVED androidx.compose.ui:ui-geometry [1.2.1]
+  RANGE UNRESOLVED androidx.compose.ui:ui-graphics [1.2.1]
+  RANGE UNRESOLVED androidx.compose.ui:ui-text [1.2.1]
+  RANGE UNRESOLVED androidx.compose.ui:ui-unit [1.2.1]
+  RANGE UNRESOLVED androidx.compose.ui:ui-util [1.2.1]
+  RANGE UNRESOLVED androidx.savedstate:savedstate [1.2.0]
+  RANGE UNRESOLVED androidx.compose.ui:ui-geometry [1.0.0]
+  RANGE UNRESOLVED androidx.compose.ui:ui-util [1.0.0]
+== PHASE 1: walk POMs ==

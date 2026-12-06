@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpendMate</string>
+    <string name="tagline">Track Every Expense. Control Every Day. Save More.</string>
+    <string name="widget_name">SpendMate Money</string>
+    <string name="notification_channel_budget">Budget reminders</string>
+    <string name="notification_channel_summary">Daily summary</string>
+</resources>

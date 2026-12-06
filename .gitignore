@@ -1,0 +1,17 @@
+# Gradle / Android
+.gradle/
+local.properties
+**/build/
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+keystore.properties
+*.keystore
+*.jks
+# Paparazzi snapshots are generated; keep the golden files, ignore raw output
+# (goldens live under src/test/snapshots after first record run)
+# OS
+.DS_Store
